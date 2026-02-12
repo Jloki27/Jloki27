@@ -1,16 +1,24 @@
-## Hi there 👋
+# John Humphrey Hernandez 👋
 
-<!--
-**Jloki27/Jloki27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Computer Science Student  
+👨‍💻 Software Developer
+🔥 Firebase | Mobile Applications  
 
-Here are some ideas to get you started:
+## About Me
+I am a Computer Science student focused on building practical mobile
+and system-based applications using C#,JAVA,KOTLIN.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **MS-FIND** – Maswerte Supermarket Fast Intelligent Navigation 
+  Android-based indoor navigation system for supermarkets.
+
+- **Learning Resource Sharing App** (Planned)  
+  Platform for sharing lecture notes, PDFs, and academic resources.
+
+## Skills
+- Java (Android Studio)
+- Firebase
+- C#
+- Kotlin
+
+🚧 *This profile is continuously updated with academic and personal projects.*
