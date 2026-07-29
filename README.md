@@ -1,7 +1,7 @@
 # John Humphrey Hernandez 👋
 
-🎓 BS Computer Science Student  
-👨‍💻 Software Developer
+🎓 BS Computer Science Graduate  
+👨‍💻 Future IT/Software Developer
 🔥 Firebase | Mobile Applications  
 
 ## About Me
@@ -20,5 +20,6 @@ and system-based applications using C#,JAVA,KOTLIN.
 - Firebase
 - C#
 - Kotlin
+- Python (Progressive)
 
 🚧 *This profile is continuously updated with academic and personal projects.*
