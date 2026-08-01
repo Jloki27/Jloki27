@@ -9,11 +9,7 @@ I am a Computer Science student focused on building practical mobile
 and system-based applications using C#,JAVA,KOTLIN.
 
 ## Projects
-- **MS-FIND** – Maswerte Supermarket Fast Intelligent Navigation 
-  Android-based indoor navigation system for supermarkets.
 
-- **Learning Resource Sharing App** (Planned)  
-  Platform for sharing lecture notes, PDFs, and academic resources.
 
 ## Skills
 - Java (Android Studio)
